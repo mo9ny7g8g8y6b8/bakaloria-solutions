@@ -1,0 +1,18 @@
+{
+  "name": "بكالوريا بلس | كل الحلول",
+  "short_name": "بكالوريا بلس",
+  "description": "كل حلول بكالوريا بلس في تطبيق واحد: جافا سكريبت، بايثون، الثقافة المالية عربي ولغات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#FFD400",
+  "icons": [
+    { "src": "../assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "../assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "../assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
